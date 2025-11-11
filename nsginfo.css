@@ -1,0 +1,11 @@
+body {
+    background-color: gold;
+}
+div {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #c8b3b3;
+}
+
